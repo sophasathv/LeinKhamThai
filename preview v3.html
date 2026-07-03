@@ -4,6 +4,7 @@
 <title>Lein Kham Thaï — Haute Cuisine Asiatique</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<!-- Sélection de polices haute couture : Cormorant Garamond pour l'élégance littéraire, Inter pour la rigueur contemporaine -->
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&amp;family=Inter:wght@200;300;400;500&amp;display=swap" rel="stylesheet">
 <style>
   :root {
@@ -492,10 +493,16 @@
     .mobile-overlay.open { transform: translateY(0); }
     .mobile-overlay a { font-family: var(--font-serif); font-size: 1.8rem; font-weight: 300; letter-spacing: 0.1em; }
   }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
 </style>
 </head>
 <body>
 
+<!-- Navigation Mobile haute couture -->
 <div class="mobile-overlay open" id="mobileOverlay">
   <a href="#propos">Le Mot du Propriétaire</a>
   <a href="#art">L'Art Culinaire</a>
@@ -548,8 +555,12 @@
     <div class="philosophy-text">
       <span class="section-meta">Philosophie</span>
       <h2>Un voyage sensoriel au cœur de la Thaïlande</h2>
-      <p>Plongez dans l'effervescence de Bangkok sans quitter votre table. Notre cuisine capture l’âme de la street food thaïlandaise pour vous offrir un voyage immédiat, authentique et vibrant.</p>
-      <p>Chaque assiette célèbre l'équilibre sacré des quatre piliers thaïlandais : acidité, piquant, sucré et salin. Fidèles à la tradition, nous travaillons nos produits avec exigence : nos bouillons mijotent pendant des dizaines d’heures, et nos épices sont pilonnées à la minute pour libérer toute leur intensité.</p>
+      <p>Plongez dans l'effervescence de Bangkok sans quitter votre table. Notre cuisine capture l’âme de la street food thaïlandaise pour vous offrir un voyage immédiat, authentique et vibrant.
+
+Chaque assiette célèbre l'équilibre sacré des quatre piliers thaïlandais : acidité, piquant, sucré et salin. Fidèles à la tradition, nous travaillons nos produits avec exigence : nos bouillons mijotent pendant des dizaines d’heures, et nos épices sont pilonnées à la minute pour libérer toute leur intensité.
+
+Plus qu'un repas, une véritable immersion au pays du Sourire.</p>
+      <p>Nos bouillons font l'objet d'une réduction lente de plusieurs dizaines d'heures, tandis que nos épices sont torréfiées et pilonnées à la minute pour libérer leurs huiles essentielles les plus subtiles.</p>
     </div>
     <div class="philosophy-showcase">
       <img src="lein kham thai.avif" alt="Création signature Lein Kham Thaï">
@@ -567,6 +578,7 @@
     
     <div class="gastronomic-menu">
       
+      <!-- PRÉLUDES & ENTRÉES -->
       <div class="menu-category">
         <h3>Entrées <span style="font-size:1rem; font-weight:300; display:block; color:var(--english-gold);">Appetizers</span></h3>
         <div class="luxury-item">
@@ -575,14 +587,299 @@
             <span class="item-price">10.00$</span>
           </div>
           <p class="item-details">Bouchées fines de porc et crevettes associées à la profondeur des champignons shiitake.</p>
+          <span class="item-translation">Delicate pork and shrimp dumplings enhanced with the depth of shiitake mushrooms.</span>
         </div>
+        <div class="luxury-item">
+          <div class="item-title-row">
+            <h4>Har Gow</h4>
+            <span class="item-price">10.00$</span>
+          </div>
+          <p class="item-details">Raviolis impériaux chinois translucides cuits vapeur, cœur de crevettes roses.</p>
+          <span class="item-translation">Translucent steamed imperial Chinese dumplings with a pink shrimp core.</span>
         </div>
+        <div class="luxury-item">
+          <div class="item-title-row">
+            <h4>Dumplings de Porc (3 mcx)</h4>
+            <span class="item-price">6.40$</span>
+          </div>
+          <p class="item-details">Farce fine de porc aux arômes d'oignon, d'ail doux et de champignons, réduction de sauce soya.</p>
+          <span class="item-translation">Pork dumplings (3 pcs) – Fine pork filling with notes of onion, sweet garlic, and mushrooms, soy sauce reduction.</span>
+        </div>
+        <div class="luxury-item">
+          <div class="item-title-row">
+            <h4>Rouleaux Impériaux</h4>
+            <span class="item-price">8.60$</span>
+          </div>
+          <p class="item-details">Croustillants de vermicelles et légumes croquants. Déclinaison au choix : Porc, Bœuf ou Végétarien. Servis avec une sauce poisson traditionnelle.</p>
+          <span class="item-translation">Imperial Rolls – Crispy vermicelli and crunchy vegetables. Choice of: Pork, Beef, or Vegetarian. Served with traditional fish sauce.</span>
+        </div>
+        <div class="luxury-item">
+          <div class="item-title-row">
+            <h4>Rouleaux de Printemps aux Crevettes (2 mcx)</h4>
+            <span class="item-price">9.10$</span>
+          </div>
+          <p class="item-details">Fraîcheur de crevettes entières enlacées de carottes, de concombres et de vermicelles de riz, servis avec une onctueuse sauce à l'arachide.</p>
+          <span class="item-translation">Shrimp Spring Rolls (2 pcs) – Fresh whole shrimps with carrots, cucumbers, and rice vermicelli, served with a velvety peanut sauce.</span>
+        </div>
+      </div>
 
+      <!-- SOUPES ET BOUILLONS NOBLES -->
+      <div class="menu-category">
+        <h3>Soupes &amp; Bouillons Maison <span style="font-size:1rem; font-weight:300; display:block; color:var(--english-gold);">Soups &amp; Fine Broths</span></h3>
+        <div class="luxury-item">
+          <div class="item-title-row">
+            <h4>Soupe Wonton</h4>
+            <span class="item-price">19.25$ <span style="font-size:0.75rem; color:var(--muted-white);">/ Petit: 12.00$</span></span>
+          </div>
+          <p class="item-details">Bouillon maison clarifié aux effluves d'échalotes et de coriandre fraîche, romaine croquante, wontons au porc faits main et ail frit doré.</p>
+          <span class="item-translation">Wonton Soup – Clarified house broth with hints of shallots and fresh cilantro, crisp romaine lettuce, handmade pork wontons, and golden fried garlic.</span>
+        </div>
+        <div class="luxury-item">
+          <div class="item-title-row">
+            <h4>Soupe Tonkinoise au Bœuf</h4>
+            <span class="item-price">19.25$ <span style="font-size:0.75rem; color:var(--muted-white);">/ Petit: 12.00$</span></span>
+          </div>
+          <p class="item-details">Fines lamelles de bœuf saisies, vermicelles de riz, fèves germées et coriandre fraîche plongés dans notre riche bouillon secret d'infusion lente.</p>
+          <span class="item-translation">Beef Tonkin Soup (Pho) – Seared thin slices of beef, rice vermicelli, bean sprouts, and fresh cilantro submerged in our rich, slow-infused secret broth.</span>
+        </div>
+        <div class="luxury-item">
+          <div class="item-title-row">
+            <h4>Soupe Tonkinoise au Poulet</h4>
+            <span class="item-price">19.25$ <span style="font-size:0.75rem; color:var(--muted-white);">/ Petit: 12.00$</span></span>
+          </div>
+          <p class="item-details">Aiguillettes de poulet tendres, vermicelles de riz traditionnels, fèves germées croquantes et herbes fraîches ciselées.</p>
+          <span class="item-translation">Chicken Tonkin Soup (Pho) – Tender chicken strips, traditional rice vermicelli, crunchy bean sprouts, and finely sliced fresh herbs.</span>
+        </div>
+      </div>
+
+      <!-- LES CRÉATIONS CRUES ET LES GRANDS CLASSIQUES -->
+      <div class="menu-category">
+        <h3>Plats Traditionnels &amp; Tartares <span style="font-size:1rem; font-weight:300; display:block; color:var(--english-gold);">Traditional Dishes &amp; Tartars</span></h3>
+        <div class="luxury-item">
+          <div class="item-title-row">
+            <h4>Tom Yum Signature</h4>
+            <span class="item-price">24.50$</span>
+          </div>
+          <p class="item-details">Création d'exception aux crevettes et lait de coco. Équilibre divin de tomates, gingembre fresco, citronnelle sauvage, galanga et feuilles de lime kaffir.</p>
+          <span class="item-translation">Signature Tom Yum – Outstanding shrimp and coconut milk creation. A divine balance of tomatoes, fresh ginger, wild lemongrass, galangal, and kaffir lime leaves.</span>
+        </div>
+        <div class="luxury-item">
+          <div class="item-title-row">
+            <h4>Laab Nam Tok (Tartare Thaïlandais)</h4>
+            <span class="item-price">24.50$</span>
+          </div>
+          <p class="item-details">Émincé de bœuf relevé à la sauce poisson noble, oignon rouge, coriandre fraîche and concombre, accompagné de son riz blanc.</p>
+          <span class="item-translation">Laab Nam Tok (Thai Beef Salad/Tartar) – Sliced beef tossed with premium fish sauce, red onion, fresh cilantro, and cucumber, served with white rice.</span>
+        </div>
+        <div class="luxury-item">
+          <div class="item-title-row">
+            <h4>Tartare de Saumon à la LKT</h4>
+            <span class="item-price">27.50$</span>
+          </div>
+          <p class="item-details">Saumon frais ciselé, oignons, flocons de tempura aériens, éclats de gingembre, radis mariné et concombre. Servi avec riz collant. <em>(Supplément chips aux crevettes +2.00$)</em></p>
+          <span class="item-translation">LKT Salmon Tartar – Finely chopped fresh salmon, onions, light tempura flakes, ginger shavings, pickled radish, and cucumber. Served with sticky rice.</span>
+        </div>
+        <div class="luxury-item">
+          <div class="item-title-row">
+            <h4>Salade de Papaye Verte (Som Tum)</h4>
+            <span class="item-price">17.50$</span>
+          </div>
+          <p class="item-details">Lanières fines de papaye verte pilées avec tomates fraîches, piments forts, jus de lime extrait à la minute et arachides torréfiées.</p>
+          <span class="item-translation">Green Papaya Salad (Som Tum) – Shredded green papaya pounded with fresh tomatoes, hot peppers, fresh lime juice, and roasted peanuts.</span>
+        </div>
+      </div>
+
+      <!-- L'ART DU SAUTÉ AU WOK -->
+      <div class="menu-category">
+        <h3>L'Art du Sauté au Wok <span style="font-size:1rem; font-weight:300; display:block; color:var(--english-gold);">The Art of Wok Stir-Fry</span></h3>
+        <div class="luxury-item">
+          <div class="item-title-row">
+            <h4>Pad Thaï Signature d'Exception</h4>
+            <span class="item-price">Poulet: 19.25$ <span style="font-size:0.75rem; color:var(--michelin-gold);">/ Crevette: 21.45$</span></span>
+          </div>
+          <p class="item-details">L'icône de la maison : vermicelles de riz sautés à la flamme, fèves germées, échalotes et notre sauce secrète aigre-douce.</p>
+          <span class="item-translation">Exceptional Signature Pad Thai – House icon: flame-stir-fried rice noodles, bean sprouts, shallots, and our secret sweet &amp; sour sauce. Chicken or Shrimp.</span>
+        </div>
+        <div class="luxury-item">
+          <div class="item-title-row">
+            <h4>Pad Sew au Bœuf</h4>
+            <span class="item-price">19.25$</span>
+          </div>
+          <p class="item-details">Vermicelles de riz saisis à haute température, chou frisé tendre, bœuf émincé et laque de sauce hoisin d'Asie, lime sur le côté.</p>
+          <span class="item-translation">Beef Pad See Ew – High-heat seared flat rice noodles, tender kale, sliced beef, and an Asian hoisin glaze, lime on the side.</span>
+        </div>
+        <div class="luxury-item">
+          <div class="item-title-row">
+            <h4>Le Grand Sauté au Rice (Khao Pad)</h4>
+            <span class="item-price">Végé/Poulet/Bœuf: 19.25$ <span style="font-size:0.75rem; color:var(--michelin-gold);">/ Crevette: 21.45$</span></span>
+          </div>
+          <p class="item-details">Riz blanc premium sauté aux légumes frais et sauce hoisin parfumée. La version Végétarienne inclut brocoli, oignon et chou frisé <em>(extra Tofu +2.00$)</em>.</p>
+          <span class="item-translation">Grand Fried Rice (Khao Pad) – Premium white rice stir-fried with fresh vegetables and fragrant hoisin sauce. Vege/Chicken/Beef or Shrimp.</span>
+        </div>
+        <div class="luxury-item">
+          <div class="item-title-row">
+            <h4>Rad Na Ciselé</h4>
+            <span class="item-price">21.25$</span>
+          </div>
+          <p class="item-details">Crevettes de mer, brocolis, choux-fleurs, oignons et carottes liés à l'œuf et à la goberge, nappés d'un riche coulis signature.</p>
+          <span class="item-translation">Rad Na – Sea shrimps, broccoli, cauliflower, onions, and carrots bound with egg and crab stick, smothered in a rich signature gravy.</span>
+        </div>
+      </div>
+
+      <!-- SPÉCIALITÉS FRITES & CURRYS -->
+      <div class="menu-category">
+        <h3>Spécialités Frites &amp; Currys <span style="font-size:1rem; font-weight:300; display:block; color:var(--english-gold);">Fried Specialties &amp; Curries</span></h3>
+        <div class="luxury-item">
+          <div class="item-title-row">
+            <h4>Poulet Général Tao de la LKT</h4>
+            <span class="item-price">21.25$</span>
+          </div>
+          <p class="item-details">Suprêmes de poulet croustillants enrobés d'une sauce veloutée spéciale LKT, poivrons multicolores et oignons fondants, servis avec riz blanc.</p>
+          <span class="item-translation">LKT General Tao Chicken – Crispy chicken chunks coated in a velvety special LKT sauce, colorful bell peppers, and melting onions, served with white rice.</span>
+        </div>
+        <div class="luxury-item">
+          <div class="item-title-row">
+            <h4>Les Authentiques Boulettes de Bœuf</h4>
+            <span class="item-price">16.50$</span>
+          </div>
+          <p class="item-details">Boulettes de bœuf laotiennes artisanales façonnées selon les rituels et traditions de notre enfance.</p>
+          <span class="item-translation">Authentic Beef Meatballs – Artisanal Laotian beef meatballs shaped according to the rituals and traditions of our childhood.</span>
+        </div>
+        <div class="luxury-item">
+          <div class="item-title-row">
+            <h4>Crevettes Tempura Dorées</h4>
+            <span class="item-price">10.60$</span>
+          </div>
+          <p class="item-details">Crevettes enveloppées d'une dentelle de farine légère à l'œuf et fécule de maïs, servies avec une réduction de sauce aigre-douce.</p>
+          <span class="item-translation">Golden Shrimp Tempura – Shrimps wrapped in a light lace of egg and cornstarch batter, served with a sweet and sour sauce reduction.</span>
+        </div>
+        <div class="luxury-item">
+          <div class="item-title-row">
+            <h4>Poulet Frit à l'Ail Doux</h4>
+            <span class="item-price">15.00$</span>
+          </div>
+          <p class="item-details">Morceaux de poulet marinés et frits, parsemés d'ail croustillant sur lit de romaine, servis avec riz blanc et sauce sucrée thaï.</p>
+          <span class="item-translation">Sweet Garlic Fried Chicken – Marinated and fried chicken pieces sprinkled with crispy garlic on a bed of romaine, served with white rice and sweet Thai sauce.</span>
+        </div>
+        <div class="luxury-item">
+          <div class="item-title-row">
+            <h4>Curry (Rouge ou Vert)</h4>
+            <span class="item-price">20.75$</span>
+          </div>
+          <p class="item-details">Pâte d'épices fraîches et aromates pilés, crème de lait de coco d'extraction, poulet tendre, piments chili et feuilles de basilic sacré thaï. Servi avec riz.</p>
+          <span class="item-translation">Fragrant Curry (Red or Green) – Fresh spice paste, coconut milk, tender chicken, chili peppers, and sacred Thai basil leaves. Served with rice.</span>
+        </div>
+      </div>
+
+      <!-- LA SÉLECTION SUSHIS -->
+      <div class="menu-category">
+        <h3>Sushis <span style="font-size:1rem; font-weight:300; display:block; color:var(--english-gold);">The Sushi Craftsmanship</span></h3>
+        <div class="luxury-item">
+          <div class="item-title-row">
+            <h4>Créations Uniques &amp; Classiques</h4>
+            <span class="item-price">De 18.00$ à 26.50$</span>
+          </div>
+          <p class="item-details">
+            • Sushi du Chef d'exception (17 mcx) — 26.50$<br>
+            • Nigiri Saumon Raffiné — 21.50$<br>
+            • Maki Californien / Philadelphia / Saumon / Crevette / Végétarien ou Mixte — 18.00$<br>
+            • Sushi Frit Signature — 20.00$
+          </p>
+          <span class="item-translation">Unique &amp; Classic Creations (Chef's Selection 17pcs, Refined Salmon Nigiri, Assorted Makis, Signature Fried Sushi) – From $18.00 to $26.50.</span>
+        </div>
+        <div class="luxury-item">
+          <div class="item-title-row">
+            <h4>Grands Plateaux de Partage</h4>
+            <span class="item-price">Réguliers ou Frits</span>
+          </div>
+          <p class="item-details">
+            • Plateau 20 pièces : Régulier 36.00$ / Frit 40.00$<br>
+            • Plateau 50 pièces : Régulier 87.00$ / Frit 90.00$<br>
+            • Plateau 100 pièces d'Exception : Régulier 160.00$ / Frit 170.00$
+          </p>
+          <span class="item-translation">Large Sharing Platters – 20, 50, or 100 exceptional pieces (Regular or Fried options). From $36.00 to $170.00.</span>
+        </div>
+      </div>
+
+      <!-- LES REPAS POKÉBOLS -->
+      <div class="menu-category">
+        <h3>Les Pokébols Signature <span style="font-size:1rem; font-weight:300; display:block; color:var(--english-gold);">Signature Poké Bowls</span></h3>
+        <div class="luxury-item">
+          <div class="item-title-row">
+            <h4>Pokébol au Saumon Frais</h4>
+            <span class="item-price">20.50$</span>
+          </div>
+          <p class="item-details">Lit de riz vinaigré, dés de saumon, concombres, carottes, mangue juteuse, poivrons doux, radis mariné, graines de sésame et jeunes pousses de chou frisé. Nappé de sauce mayo épicée et sauce soya.</p>
+          <span class="item-translation">Fresh Salmon Poké Bowl – Seasoned rice bed, diced salmon, cucumbers, carrots, mango, sweet peppers, pickled radish, sesame seeds, and kale. Drizzled with spicy mayo and soy sauce.</span>
+        </div>
+        <div class="luxury-item">
+          <div class="item-title-row">
+            <h4>Pokébol aux Crevettes Tempura</h4>
+            <span class="item-price">19.50$</span>
+          </div>
+          <p class="item-details">Crevettes en tempura croustillantes, mangue, concombres, carottes et chou frisé, réveillés par notre sauce douce et mayonnaise épicée.</p>
+          <span class="item-translation">Shrimp Tempura Poké Bowl – Crispy shrimp tempura, mango, cucumbers, carrots, and kale, elevated by our sweet sauce and spicy mayonnaise.</span>
+        </div>
+        <div class="luxury-item">
+          <div class="item-title-row">
+            <h4>Pokébol au Poulet Tendre</h4>
+            <span class="item-price">18.00$</span>
+          </div>
+          <p class="item-details">Suprême de poulet, assortiment de légumes croquants, mangue fraîche, riz blanc, mariés aux notes sucrées et épicées de nos sauces.</p>
+          <span class="item-translation">Tender Chicken Poké Bowl – Chicken supreme, assorted crunchy vegetables, fresh mango, white rice, paired with the sweet and spicy notes of our sauces.</span>
+        </div>
+      </div>
+
+      <!-- DOUCEURS & À-CÔTÉS -->
+      <div class="menu-category">
+        <h3>Douceurs &amp; Éléments d'Accompagnement <span style="font-size:1rem; font-weight:300; display:block; color:var(--english-gold);">Sweets &amp; Side Dishes</span></h3>
+        <div class="luxury-item">
+          <div class="item-title-row">
+            <h4>Bananes Croustillantes Impériales</h4>
+            <span class="item-price">10.00$</span>
+          </div>
+          <p class="item-details">Banane frite dans une fine pâte croustillante de blé, servie à votre convenance avec crème fouettée aérienne, coulis de chocolat noir, coulis de fraises ou sirop de table.</p>
+          <span class="item-translation">Imperial Crispy Bananas – Deep-fried banana in a thin crispy pastry, served with whipped cream and your choice of chocolate, strawberry syrup, or table syrup.</span>
+        </div>
+        <div class="luxury-item">
+          <div class="item-title-row">
+            <h4>Fleur de Lotus de tradition</h4>
+            <span class="item-price">5.50$</span>
+          </div>
+          <p class="item-details">Pâtisserie artisanale légère à base de farine de riz, lait de coco de première presse et grains de sésame grillés.</p>
+          <span class="item-translation">Traditional Lotus Flower – Light artisanal pastry made from rice flour, first-press coconut milk, and toasted sesame seeds.</span>
+        </div>
+        <div class="luxury-item">
+          <div class="item-title-row">
+            <h4>Chips aux Crevettes</h4>
+            <span class="item-price">5.50$</span>
+          </div>
+          <p class="item-details">Soufflés craquants de tapioca et véritable essence de crevettes sauvages, ail doux et sel de mer.</p>
+          <span class="item-translation">Shrimp Crackers – Crispy tapioca puffs infused with wild shrimp essence, sweet garlic, and sea salt.</span>
+        </div>
+        <div class="luxury-item">
+          <div class="item-title-row">
+            <h4>Les Subtiles Évolutions (Extras)</h4>
+            <span class="item-price">À la carte</span>
+          </div>
+          <p class="item-details">
+            Crevette (4) : 6.50$ | Saumon : 6.00$ | Bœuf : 5.00$ | Poulet / Nouilles : 4.50$ | Wonton (5) / Bouillon : 5.00$ | Sauce sauté : 5.00$ | Riz / Légumes : 3.50$ | Sauce trempette : 1.70$ | Œuf : 1.25$
+          </p>
+          <span class="item-translation">Subtle Enhancements (Extras) – Shrimps (4): $6.50 | Salmon: $6.00 | Beef: $5.00 | Chicken/Noodles: $4.50 | Wontons(5)/Broth: $5.00 | Stir-fry sauce: $5.00 | Rice/Veg: $3.50 | Dipping sauce: $1.70 | Egg: $1.25</span>
+        </div>
+      </div>
+
+      <!-- BLOC DE REMERCIEMENTS DU PROPRIÉTAIRE -->
       <div class="owner-thanks-block">
         <span class="thanks-thai">ขอบคุณ</span>
         <p class="thanks-fr">« Du plus profond du cœur, merci de votre confiance, de votre fidélité et de partager avec nous l’amour de notre culture culinaire. »</p>
         <p class="thanks-en">« From the bottom of our hearts, thank you for your trust, your loyalty, and for sharing with us the love for our culinary heritage. »</p>
         <span class="thanks-signature">— Le Propriétaire / The Owner</span>
+      </div>
+
+      <div class="menu-disclaimer">
+        * Attention : Nos créations culinaires peuvent contenir des traces de noix, d'arachides, de poisson et de fruits de mer. Tous nos prix s'entendent hors taxes et sont sujets à modification sans préavis. * <br>
+        <span style="font-size: 0.75rem; color: var(--english-gold);">* Please note: Our culinary creations may contain traces of nuts, peanuts, fish, and seafood. Prices exclude taxes and are subject to change without notice. *</span>
       </div>
     </div>
   </div>
@@ -620,7 +917,7 @@
       </div>
       <div class="footer-col">
         <h4>À la discrétion de nos hôtes / Notice</h4>
-        <p>Afin de vous garantir une expérience parfaite, merci de nous signaler toute allergie sévère ou tolérance au piment à l'avance. Merci!</p>
+        <p>Afin de vous garantir une expérience parfaite, merci de nous signaler toute allergie sévère ou tolérance au piment au l'avancce. Merci!</p>
         <p>Des stationnements privés sont gracieusement mis à votre disposition à l'arrière de l'établissement.</p>
       </div>
     </div>
@@ -633,6 +930,7 @@
 </footer>
 
 <script>
+  // Effet d'enroulement chic sur le header lors du défilement
   const header = document.getElementById('mainHeader');
   window.addEventListener('scroll', () => {
     if (window.scrollY > 50) {
@@ -642,6 +940,7 @@
     }
   });
 
+  // Gestion délicate du menu mobile
   const menuBtn = document.getElementById('menuBtn');
   const mobileOverlay = document.getElementById('mobileOverlay');
   menuBtn.addEventListener('click', () => {
