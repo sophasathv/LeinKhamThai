@@ -1,0 +1,657 @@
+<html lang="fr"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lein Kham Thaï — Haute Cuisine Asiatique</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&amp;family=Inter:wght@200;300;400;500&amp;display=swap" rel="stylesheet">
+<style>
+  :root {
+    --luxury-black: #0D0D0D;   /* Noir mat profond */
+    --luxury-dark: #141414;    /* Anthracite feutré */
+    --michelin-gold: #C5A880;  /* Or champagne éteint, très haut de gamme */
+    --michelin-gold-light: #E5D5C0;
+    --pure-white: #FFFFFF;
+    --muted-white: rgba(255, 255, 255, 0.7);
+    --english-gold: rgba(197, 168, 128, 0.6); /* Couleur délicate pour la traduction anglaise */
+    --subtle-line: rgba(197, 168, 128, 0.15); /* Lignes fines de délimitation */
+    
+    --font-serif: 'Cormorant Garamond', serif;
+    --font-sans: 'Inter', sans-serif;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; background: var(--luxury-black); }
+  
+  body {
+    font-family: var(--font-sans);
+    color: var(--pure-white);
+    background: var(--luxury-black);
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.6;
+  }
+
+  a { color: inherit; text-decoration: none; }
+  img { display: block; max-width: 100%; height: auto; }
+
+  /* Focus accessible et élégant */
+  :focus-visible {
+    outline: 1px solid var(--michelin-gold);
+    outline-offset: 4px;
+  }
+
+  .container {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 40px;
+  }
+
+  /* ---------- HAUTE NAVIGATION ---------- */
+  header.premium-nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    background: rgba(13, 13, 13, 0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--subtle-line);
+    transition: padding 0.3s ease;
+  }
+  .nav-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 24px 0;
+    transition: padding 0.3s ease;
+  }
+  header.premium-nav.scrolled .nav-inner {
+    padding: 14px 0;
+  }
+  .brand-logo-wrap img {
+    height: 48px;
+    width: auto;
+    object-fit: contain;
+  }
+  nav.main-menu {
+    display: flex;
+    gap: 48px;
+  }
+  nav.main-menu a {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.25em;
+    font-weight: 300;
+    color: var(--muted-white);
+    transition: color 0.3s ease;
+  }
+  nav.main-menu a:hover {
+    color: var(--michelin-gold);
+  }
+  .menu-trigger { display: none; background: none; border: none; cursor: pointer; }
+  .menu-trigger span { display: block; width: 24px; height: 1px; background: var(--michelin-gold); margin: 6px 0; }
+
+  /* ---------- HERO : LE MANIFESTE ---------- */
+  .hero-luxury {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+    padding-top: 100px;
+    background: radial-gradient(circle at 80% 50%, rgba(197, 168, 128, 0.04) 0%, transparent 70%);
+  }
+  .hero-content {
+    max-width: 850px;
+  }
+  .hero-luxury .stars {
+    color: var(--michelin-gold);
+    letter-spacing: 6px;
+    font-size: 0.85rem;
+    margin-bottom: 24px;
+    display: block;
+  }
+  .hero-luxury h1 {
+    font-family: var(--font-serif);
+    font-size: clamp(2.8rem, 6vw, 5.2rem);
+    font-weight: 300;
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+    margin-bottom: 32px;
+  }
+  .hero-luxury h1 em {
+    font-style: italic;
+    font-weight: 300;
+    color: var(--michelin-gold);
+  }
+  .hero-luxury p.manifesto {
+    font-family: var(--font-serif);
+    font-size: clamp(1.2rem, 2vw, 1.6rem);
+    font-style: italic;
+    font-weight: 300;
+    color: var(--muted-white);
+    line-height: 1.6;
+    margin-bottom: 48px;
+    border-left: 1px solid var(--michelin-gold);
+    padding-left: 24px;
+  }
+
+  /* ---------- SECTION : LE MOT DU PROPRIÉTAIRE ---------- */
+  .owner-word {
+    padding: 140px 0;
+    background: var(--luxury-dark);
+    border-top: 1px solid var(--subtle-line);
+  }
+  .owner-grid {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr 1.5fr;
+    gap: 60px;
+    align-items: center;
+  }
+  .owner-title {
+    font-family: var(--font-serif);
+    font-size: clamp(1.8rem, 3vw, 2.6rem);
+    font-weight: 300;
+    line-height: 1.3;
+    color: var(--michelin-gold);
+  }
+  .owner-portrait-wrap {
+    position: relative;
+    border: 1px solid var(--subtle-line);
+    padding: 16px;
+    background: var(--luxury-black);
+  }
+  .owner-portrait-wrap img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    filter: grayscale(15%) contrast(105%);
+    transition: filter 0.4s ease;
+  }
+  .owner-portrait-wrap:hover img {
+    filter: grayscale(0%) contrast(100%);
+  }
+  .owner-text {
+    font-family: var(--font-serif);
+    font-size: clamp(1.1rem, 1.6vw, 1.35rem);
+    font-weight: 300;
+    line-height: 1.7;
+    color: var(--pure-white);
+  }
+  .owner-text p {
+    margin-bottom: 24px;
+    text-align: justify;
+  }
+  .owner-signature {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-size: 1.2rem;
+    color: var(--michelin-gold);
+    margin-top: 32px;
+    display: block;
+    letter-spacing: 0.05em;
+  }
+
+  /* ---------- SECTION : L'ART ET LA PHILOSOPHIE ---------- */
+  .philosophy-section {
+    padding: 140px 0;
+    border-top: 1px solid var(--subtle-line);
+    background: var(--luxury-black);
+  }
+  .asymmetric-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 80px;
+    align-items: center;
+  }
+  .philosophy-text .section-meta {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.3em;
+    color: var(--michelin-gold);
+    margin-bottom: 16px;
+    display: block;
+  }
+  .philosophy-text h2 {
+    font-family: var(--font-serif);
+    font-size: clamp(2.2rem, 4vw, 3.5rem);
+    font-weight: 300;
+    line-height: 1.2;
+    margin-bottom: 28px;
+  }
+  .philosophy-text p {
+    color: var(--muted-white);
+    font-size: 0.95rem;
+    font-weight: 300;
+    margin-bottom: 20px;
+    text-align: justify;
+  }
+  .philosophy-showcase {
+    position: relative;
+    border: 1px solid var(--subtle-line);
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .philosophy-showcase img {
+    max-height: 280px;
+    width: auto;
+    object-fit: contain;
+  }
+
+  /* ---------- SECTION : LA CARTE ÉPHÉMÈRE ---------- */
+  .menu-section {
+    padding: 140px 0;
+    background: var(--luxury-dark);
+    border-top: 1px solid var(--subtle-line);
+  }
+  .menu-header {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 100px;
+  }
+  .menu-header .section-meta {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.3em;
+    color: var(--michelin-gold);
+    margin-bottom: 16px;
+    display: block;
+  }
+  .menu-header h2 {
+    font-family: var(--font-serif);
+    font-size: clamp(2.2rem, 4vw, 3.5rem);
+    font-weight: 300;
+    margin-bottom: 24px;
+  }
+  .menu-header p {
+    font-size: 0.9rem;
+    color: var(--muted-white);
+    font-weight: 300;
+  }
+
+  .gastronomic-menu {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px 100px;
+  }
+  .menu-category {
+    margin-bottom: 20px;
+  }
+  .menu-category h3 {
+    font-family: var(--font-serif);
+    font-size: 1.8rem;
+    font-weight: 400;
+    letter-spacing: 0.05em;
+    border-bottom: 1px solid var(--subtle-line);
+    padding-bottom: 16px;
+    margin-bottom: 40px;
+    color: var(--michelin-gold);
+  }
+  .luxury-item {
+    margin-bottom: 36px;
+  }
+  .item-title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 8px;
+  }
+  .item-title-row h4 {
+    font-family: var(--font-serif);
+    font-size: 1.35rem;
+    font-weight: 400;
+    letter-spacing: 0.02em;
+  }
+  .item-price {
+    font-family: var(--font-sans);
+    font-size: 0.85rem;
+    font-weight: 300;
+    color: var(--michelin-gold);
+    letter-spacing: 0.1em;
+  }
+  .item-details {
+    font-size: 0.88rem;
+    color: var(--muted-white);
+    font-weight: 300;
+    line-height: 1.5;
+  }
+  .item-translation {
+    font-size: 0.78rem;
+    color: var(--english-gold);
+    font-style: italic;
+    font-weight: 300;
+    line-height: 1.4;
+    margin-top: 4px;
+    display: block;
+  }
+  
+  /* BLOC REMERCIEMENTS CHIC */
+  .owner-thanks-block {
+    grid-column: span 2;
+    text-align: center;
+    padding: 60px 40px;
+    margin-top: 40px;
+    background: rgba(197, 168, 128, 0.02);
+    border: 1px solid var(--subtle-line);
+  }
+  .thanks-thai {
+    font-family: var(--font-serif);
+    font-size: 2.2rem;
+    color: var(--michelin-gold);
+    letter-spacing: 0.05em;
+    margin-bottom: 16px;
+    display: block;
+  }
+  .thanks-fr {
+    font-family: var(--font-serif);
+    font-size: 1.3rem;
+    font-weight: 300;
+    font-style: italic;
+    color: var(--pure-white);
+    max-width: 700px;
+    margin: 0 auto 12px;
+    line-height: 1.5;
+  }
+  .thanks-en {
+    font-family: var(--font-serif);
+    font-size: 1.05rem;
+    font-weight: 300;
+    font-style: italic;
+    color: var(--english-gold);
+    max-width: 650px;
+    margin: 0 auto 16px;
+    line-height: 1.5;
+  }
+  .thanks-signature {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.25em;
+    color: var(--michelin-gold);
+    display: block;
+  }
+
+  .menu-disclaimer {
+    grid-column: span 2;
+    text-align: center;
+    font-size: 0.8rem;
+    color: var(--michelin-gold);
+    font-style: italic;
+    border-top: 1px solid var(--subtle-line);
+    padding-top: 40px;
+    margin-top: 20px;
+    letter-spacing: 0.05em;
+  }
+
+  /* ---------- SECTION : LES CRITIQUES GASTRONOMIQUES ---------- */
+  .reviews-section {
+    padding: 120px 0;
+    background: var(--luxury-black);
+    border-top: 1px solid var(--subtle-line);
+    border-bottom: 1px solid var(--subtle-line);
+  }
+  .review-slider {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  .review-card p {
+    font-family: var(--font-serif);
+    font-size: clamp(1.5rem, 3vw, 2.3rem);
+    line-height: 1.5;
+    font-style: italic;
+    font-weight: 300;
+    margin-bottom: 32px;
+  }
+  .review-author {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.25em;
+    color: var(--michelin-gold);
+  }
+
+  /* ---------- LES COORDONNÉES (FOOTER) ---------- */
+  footer.premium-footer {
+    background: var(--luxury-dark);
+    border-top: 1px solid var(--subtle-line);
+    padding: 100px 0 40px;
+    font-size: 0.85rem;
+    font-weight: 300;
+  }
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr;
+    gap: 80px;
+    margin-bottom: 80px;
+  }
+  .footer-col h4 {
+    font-family: var(--font-serif);
+    font-size: 1.1rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--michelin-gold);
+    margin-bottom: 24px;
+    font-weight: 400;
+  }
+  .footer-col p {
+    color: var(--muted-white);
+    line-height: 1.8;
+    margin-bottom: 12px;
+  }
+  .footer-col a:hover {
+    color: var(--michelin-gold);
+  }
+  .hours-list .hour-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+    color: var(--muted-white);
+  }
+  .hour-item span:last-child {
+    color: var(--michelin-gold-light);
+  }
+  .footer-logo-wrap img {
+    height: 60px;
+    width: auto;
+    margin-bottom: 24px;
+    object-fit: contain;
+  }
+  .footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    padding-top: 32px;
+    font-size: 0.72rem;
+    letter-spacing: 0.1em;
+    color: rgba(255, 255, 255, 0.3);
+  }
+
+  /* ---------- RESPONSIVE ARCHITECTURE ---------- */
+  @media (max-width: 992px) {
+    .owner-grid, .asymmetric-grid { grid-template-columns: 1fr; gap: 40px; }
+    .gastronomic-menu { grid-template-columns: 1fr; gap: 60px; }
+    .footer-grid { grid-template-columns: 1fr; gap: 48px; }
+    nav.main-menu { display: none; }
+    .menu-trigger { display: block; }
+    
+    /* Ajustement de l'ordre d'affichage sur mobile pour le mot du propriétaire */
+    .owner-grid {
+      display: flex;
+      flex-direction: column;
+    }
+    .owner-title { text-align: center; }
+    .owner-portrait-wrap { max-width: 400px; margin: 0 auto; }
+    
+    /* Menu mobile épuré */
+    .mobile-overlay {
+      position: fixed; top: 0; left: 0; width: 100%; height: 100vh;
+      background: var(--luxury-black); z-index: 90;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 32px; transform: translateY(-100%); transition: transform 0.5s cubic-bezier(0.77, 0, 0.175, 1);
+    }
+    .mobile-overlay.open { transform: translateY(0); }
+    .mobile-overlay a { font-family: var(--font-serif); font-size: 1.8rem; font-weight: 300; letter-spacing: 0.1em; }
+  }
+</style>
+</head>
+<body>
+
+<div class="mobile-overlay open" id="mobileOverlay">
+  <a href="#propos">Le Mot du Propriétaire</a>
+  <a href="#art">L'Art Culinaire</a>
+  <a href="#carte">La Carte</a>
+  <a href="#contact">Coordonnées</a>
+</div>
+
+<header class="premium-nav" id="mainHeader">
+  <div class="container nav-inner">
+    <a href="#" class="brand-logo-wrap" title="Lein Kham Thaï — Accueil">
+      <img src="lein kham thai.avif" alt="Lein Kham Thaï Logo">
+    </a>
+    <nav class="main-menu">
+      <a href="#propos">Le Mot du Propriétaire</a>
+      <a href="#art">L'Art Culinaire</a>
+      <a href="#carte">La Carte</a>
+    </nav>
+    <button class="menu-trigger" id="menuBtn" aria-label="Menu principal">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<section class="hero-luxury">
+  <div class="container hero-content">
+    <span class="stars">✧ ✧ ✧</span>
+    <h1>L'harmonie pure du Sud-Est Asiatique,<br><em>interprétée avec audace.</em></h1>
+    <p class="manifesto">Une quête absolue de vérité gustative où chaque assiette devient une invitation au voyage à travers les terres thaïlandaises, pensée avec la grâce et la générosité de la haute gastronomie contemporaine.</p>
+  </div>
+</section>
+
+<section class="owner-word" id="propos">
+  <div class="container owner-grid">
+    <div class="owner-title">
+      <span>Le Mot du<br>Propriétaire</span>
+    </div>
+    <div class="owner-portrait-wrap">
+      <img src="lein k. 8k.jpeg" alt="Portrait de Lein Kham Thai">
+    </div>
+    <div class="owner-text">
+      <p>« Cuisiner de manière profondément authentique est un engagement sacré. C'est préserver les gestes ancestraux, respecter l’âme des épices fraîches et retrouver l’exactitude des saveurs de mon enfance. »</p>
+      <p>« Cependant, la gastronomie est avant tout un moment de partage. C’est pourquoi notre cuisine s'adapte avec délicatesse et bienveillance à chacun de nos hôtes, modulant les intensités et les profils aromatiques pour que tout le monde, sans exception, trouve sa place et son bonheur autour de notre table. »</p>
+      <span class="owner-signature">— Lein Kham Thai</span>
+    </div>
+  </div>
+</section>
+
+<section class="philosophy-section" id="art">
+  <div class="container asymmetric-grid">
+    <div class="philosophy-text">
+      <span class="section-meta">Philosophie</span>
+      <h2>Un voyage sensoriel au cœur de la Thaïlande</h2>
+      <p>Plongez dans l'effervescence de Bangkok sans quitter votre table. Notre cuisine capture l’âme de la street food thaïlandaise pour vous offrir un voyage immédiat, authentique et vibrant.</p>
+      <p>Chaque assiette célèbre l'équilibre sacré des quatre piliers thaïlandais : acidité, piquant, sucré et salin. Fidèles à la tradition, nous travaillons nos produits avec exigence : nos bouillons mijotent pendant des dizaines d’heures, et nos épices sont pilonnées à la minute pour libérer toute leur intensité.</p>
+    </div>
+    <div class="philosophy-showcase">
+      <img src="lein kham thai.avif" alt="Création signature Lein Kham Thaï">
+    </div>
+  </div>
+</section>
+
+<section class="menu-section" id="carte">
+  <div class="container">
+    <div class="menu-header">
+      <span class="section-meta">Collection Actuelle / Current Collection</span>
+      <h2>La Carte Gastronomique</h2>
+      <p>Un parcours sensoriel hérité des traditions thaïlandaises et laotiennes et sublimé par notre équipe.</p>
+    </div>
+    
+    <div class="gastronomic-menu">
+      
+      <div class="menu-category">
+        <h3>Entrées <span style="font-size:1rem; font-weight:300; display:block; color:var(--english-gold);">Appetizers</span></h3>
+        <div class="luxury-item">
+          <div class="item-title-row">
+            <h4>Siu Mai</h4>
+            <span class="item-price">10.00$</span>
+          </div>
+          <p class="item-details">Bouchées fines de porc et crevettes associées à la profondeur des champignons shiitake.</p>
+        </div>
+        </div>
+
+      <div class="owner-thanks-block">
+        <span class="thanks-thai">ขอบคุณ</span>
+        <p class="thanks-fr">« Du plus profond du cœur, merci de votre confiance, de votre fidélité et de partager avec nous l’amour de notre culture culinaire. »</p>
+        <p class="thanks-en">« From the bottom of our hearts, thank you for your trust, your loyalty, and for sharing with us the love for our culinary heritage. »</p>
+        <span class="thanks-signature">— Le Propriétaire / The Owner</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews-section">
+  <div class="container review-slider">
+    <div class="review-card">
+      <p>« Lein Kham Thaï maîtrise ses classiques avec une précision rare, offrant une lecture authentique et vibrante des traditions culinaires de l'Asie du Sud-Est.»</p>
+    </div>
+  </div>
+</section>
+
+<footer class="premium-footer" id="contact">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="footer-logo-wrap">
+          <img src="lein kham thai.avif" alt="Lein Kham Thaï">
+        </div>
+        <p>546 3e Avenue<br>Val-d'Or, QC J9P 1S4</p>
+        <p style="margin-top:16px;">
+          Tél : <a href="tel:8193545507">(819) 354-5507</a><br>
+          Courriel : <a href="mailto:Pat@leinkhamthai.com">Pat@leinkhamthai.com</a>
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Heures de Service / Hours</h4>
+        <div class="hours-list">
+          <div class="hour-item"><span>Mardi - Jeudi</span><span>11h00 - 19h30</span></div>
+          <div class="hour-item"><span>Vendredi - Samedi</span><span>11h00 - 20h00</span></div>
+          <div class="hour-item"><span>Dimanche</span><span>11h00 - 19h30</span></div>
+          <div class="hour-item"><span>Lundi</span><span>Fermé / Closed</span></div>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>À la discrétion de nos hôtes / Notice</h4>
+        <p>Afin de vous garantir une expérience parfaite, merci de nous signaler toute allergie sévère ou tolérance au piment à l'avance. Merci!</p>
+        <p>Des stationnements privés sont gracieusement mis à votre disposition à l'arrière de l'établissement.</p>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <span>© 2026 Lein Kham Thaï. Tous droits réservés.</span>
+      <span>L'harmonie pure des saveurs de l'Asie.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const header = document.getElementById('mainHeader');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 50) {
+      header.classList.add('scrolled');
+    } else {
+      header.classList.remove('scrolled');
+    }
+  });
+
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileOverlay = document.getElementById('mobileOverlay');
+  menuBtn.addEventListener('click', () => {
+    mobileOverlay.classList.toggle('open');
+  });
+  mobileOverlay.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      mobileOverlay.classList.remove('open');
+    });
+  });
+</script>
+
+</body></html>
